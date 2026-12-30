@@ -16,7 +16,7 @@ version = providers.gradleProperty('releaseVersion')
 def generatedResourcesDir = layout.buildDirectory.dir('generated-resources/main')
 def jacksonVersion = '2.23.1'
 def slf4jVersion = '2.0.20'
-def logbackVersion = '1.6.8'
+def logbackVersion = '1.6.10'
 
 sourceSets {
     main {
